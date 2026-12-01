@@ -1,0 +1,816 @@
+[
+  {
+    "id": "crd_74b7aa10f56645ffb31b5eec71360160",
+    "name": "Beast",
+    "version": "Snowfield Troublemaker",
+    "layout": "normal",
+    "released_at": "2026-07-28",
+    "image_uris": {
+      "digital": {
+        "small": "https://cards.lorcast.io/card/digital/small/crd_74b7aa10f56645ffb31b5eec71360160.avif?1785782978",
+        "normal": "https://cards.lorcast.io/card/digital/normal/crd_74b7aa10f56645ffb31b5eec71360160.avif?1785782978",
+        "large": "https://cards.lorcast.io/card/digital/large/crd_74b7aa10f56645ffb31b5eec71360160.avif?1785782978"
+      }
+    },
+    "cost": 2,
+    "inkwell": true,
+    "ink": "Ruby",
+    "inks": [
+      "Ruby"
+    ],
+    "type": [
+      "Character"
+    ],
+    "classifications": [
+      "Storyborn",
+      "Hero",
+      "Prince"
+    ],
+    "text": "Rush (This character can challenge the turn they’re played.)\nDYNAMIC MANEUVER Whenever this character challenges, if he’s at a location, he takes no damage from the challenge.",
+    "keywords": [
+      "Rush"
+    ],
+    "move_cost": null,
+    "strength": 3,
+    "willpower": 1,
+    "lore": 1,
+    "rarity": "Promo",
+    "illustrators": [
+      "Ian MacDonald"
+    ],
+    "collector_number": "1",
+    "lang": "en",
+    "flavor_text": null,
+    "tcgplayer_id": null,
+    "legalities": {
+      "core": "legal"
+    },
+    "set": {
+      "id": "set_b55bc6fc08484b40841f6956ba416fb2",
+      "code": "PD1",
+      "name": "PD1"
+    },
+    "prices": {},
+    "purchase_uris": {
+      "tcgplayer": null
+    }
+  },
+  {
+    "id": "crd_b1a43b5f8158413f81457f6268bfbc93",
+    "name": "Rapunzel",
+    "version": "Ethereal Protector",
+    "layout": "normal",
+    "released_at": "2026-07-28",
+    "image_uris": {
+      "digital": {
+        "small": "https://cards.lorcast.io/card/digital/small/crd_b1a43b5f8158413f81457f6268bfbc93.avif?1785783085",
+        "normal": "https://cards.lorcast.io/card/digital/normal/crd_b1a43b5f8158413f81457f6268bfbc93.avif?1785783085",
+        "large": "https://cards.lorcast.io/card/digital/large/crd_b1a43b5f8158413f81457f6268bfbc93.avif?1785783085"
+      }
+    },
+    "cost": 3,
+    "inkwell": false,
+    "ink": "Steel",
+    "inks": [
+      "Steel"
+    ],
+    "type": [
+      "Character"
+    ],
+    "classifications": [
+      "Storyborn",
+      "Hero",
+      "Princess",
+      "Whisper"
+    ],
+    "text": "Boost 2 {I} (Once during your turn, you may pay 2 {I} to put the top card of your deck facedown under this character.)\nCLONK! Whenever this character quests, if there’s a card under her, chosen opposing character can’t challenge until the start of your next turn.",
+    "keywords": [
+      "Boost"
+    ],
+    "move_cost": null,
+    "strength": 3,
+    "willpower": 3,
+    "lore": 2,
+    "rarity": "Promo",
+    "illustrators": [
+      "Grace Tran"
+    ],
+    "collector_number": "2",
+    "lang": "en",
+    "flavor_text": null,
+    "tcgplayer_id": null,
+    "legalities": {
+      "core": "legal"
+    },
+    "set": {
+      "id": "set_b55bc6fc08484b40841f6956ba416fb2",
+      "code": "PD1",
+      "name": "PD1"
+    },
+    "prices": {},
+    "purchase_uris": {
+      "tcgplayer": null
+    }
+  },
+  {
+    "id": "crd_74f93c661e41447bb38a29b3b68bcb32",
+    "name": "Pocahontas",
+    "version": "Guiding the Tribe",
+    "layout": "normal",
+    "released_at": "2026-07-28",
+    "image_uris": {
+      "digital": {
+        "small": "https://cards.lorcast.io/card/digital/small/crd_74f93c661e41447bb38a29b3b68bcb32.avif?1785783154",
+        "normal": "https://cards.lorcast.io/card/digital/normal/crd_74f93c661e41447bb38a29b3b68bcb32.avif?1785783154",
+        "large": "https://cards.lorcast.io/card/digital/large/crd_74f93c661e41447bb38a29b3b68bcb32.avif?1785783154"
+      }
+    },
+    "cost": 2,
+    "inkwell": true,
+    "ink": "Amber",
+    "inks": [
+      "Amber"
+    ],
+    "type": [
+      "Character"
+    ],
+    "classifications": [
+      "Storyborn",
+      "Hero",
+      "Princess"
+    ],
+    "text": "STAY CLOSE When you play this character, you may play a character with cost 1 for free.",
+    "keywords": [],
+    "move_cost": null,
+    "strength": 2,
+    "willpower": 3,
+    "lore": 1,
+    "rarity": "Promo",
+    "illustrators": [
+      "Kendall Hale"
+    ],
+    "collector_number": "3",
+    "lang": "en",
+    "flavor_text": "“These vines are far from natural. They must end somewhere.”",
+    "tcgplayer_id": null,
+    "legalities": {
+      "core": "legal"
+    },
+    "set": {
+      "id": "set_b55bc6fc08484b40841f6956ba416fb2",
+      "code": "PD1",
+      "name": "PD1"
+    },
+    "prices": {},
+    "purchase_uris": {
+      "tcgplayer": null
+    }
+  },
+  {
+    "id": "crd_25dd6a49bbce406fb5a996d5d24e76db",
+    "name": "Vixey",
+    "version": "Expert Fisher",
+    "layout": "normal",
+    "released_at": "2026-07-28",
+    "image_uris": {
+      "digital": {
+        "small": "https://cards.lorcast.io/card/digital/small/crd_25dd6a49bbce406fb5a996d5d24e76db.avif?1785783218",
+        "normal": "https://cards.lorcast.io/card/digital/normal/crd_25dd6a49bbce406fb5a996d5d24e76db.avif?1785783218",
+        "large": "https://cards.lorcast.io/card/digital/large/crd_25dd6a49bbce406fb5a996d5d24e76db.avif?1785783218"
+      }
+    },
+    "cost": 3,
+    "inkwell": true,
+    "ink": "Amethyst",
+    "inks": [
+      "Amethyst"
+    ],
+    "type": [
+      "Character"
+    ],
+    "classifications": [
+      "Storyborn",
+      "Ally"
+    ],
+    "text": "STEALING IN When you play this character, if you have a character with Evasive in play, you may return chosen character, item, or location with cost 2 or less to their player’s hand.",
+    "keywords": [],
+    "move_cost": null,
+    "strength": 2,
+    "willpower": 4,
+    "lore": 1,
+    "rarity": "Promo",
+    "illustrators": [
+      "Oggy Christiansson"
+    ],
+    "collector_number": "4",
+    "lang": "en",
+    "flavor_text": "“I’ve got my dinner. Where’s yours, Tod?”",
+    "tcgplayer_id": null,
+    "legalities": {
+      "core": "legal"
+    },
+    "set": {
+      "id": "set_b55bc6fc08484b40841f6956ba416fb2",
+      "code": "PD1",
+      "name": "PD1"
+    },
+    "prices": {},
+    "purchase_uris": {
+      "tcgplayer": null
+    }
+  },
+  {
+    "id": "crd_fd1bcf0f26094f14912fc07446c47403",
+    "name": "Buzz Lightyear",
+    "version": "Providing Cover",
+    "layout": "normal",
+    "released_at": "2026-07-28",
+    "image_uris": {
+      "digital": {
+        "small": "https://cards.lorcast.io/card/digital/small/crd_fd1bcf0f26094f14912fc07446c47403.avif?1785783294",
+        "normal": "https://cards.lorcast.io/card/digital/normal/crd_fd1bcf0f26094f14912fc07446c47403.avif?1785783294",
+        "large": "https://cards.lorcast.io/card/digital/large/crd_fd1bcf0f26094f14912fc07446c47403.avif?1785783294"
+      }
+    },
+    "cost": 4,
+    "inkwell": false,
+    "ink": "Emerald",
+    "inks": [
+      "Emerald"
+    ],
+    "type": [
+      "Character"
+    ],
+    "classifications": [
+      "Storyborn",
+      "Hero",
+      "Toy",
+      "Captain"
+    ],
+    "text": "ACTION FIGURE When you play this character, choose one of the following. If you have another Toy character in play, choose both instead:\n• You may return an action card with cost 2 or less from your discard to your hand.\n• You may play an action with cost 2 or less for free.",
+    "keywords": [],
+    "move_cost": null,
+    "strength": 4,
+    "willpower": 2,
+    "lore": 2,
+    "rarity": "Promo",
+    "illustrators": [
+      "Marcel Berg"
+    ],
+    "collector_number": "5",
+    "lang": "en",
+    "flavor_text": null,
+    "tcgplayer_id": null,
+    "legalities": {
+      "core": "legal"
+    },
+    "set": {
+      "id": "set_b55bc6fc08484b40841f6956ba416fb2",
+      "code": "PD1",
+      "name": "PD1"
+    },
+    "prices": {},
+    "purchase_uris": {
+      "tcgplayer": null
+    }
+  },
+  {
+    "id": "crd_62863900e1664d6d8be8280f6c23b65d",
+    "name": "Boo",
+    "version": "Energetic Child",
+    "layout": "normal",
+    "released_at": "2026-07-28",
+    "image_uris": {
+      "digital": {
+        "small": "https://cards.lorcast.io/card/digital/small/crd_62863900e1664d6d8be8280f6c23b65d.avif?1785783503",
+        "normal": "https://cards.lorcast.io/card/digital/normal/crd_62863900e1664d6d8be8280f6c23b65d.avif?1785783503",
+        "large": "https://cards.lorcast.io/card/digital/large/crd_62863900e1664d6d8be8280f6c23b65d.avif?1785783503"
+      }
+    },
+    "cost": 3,
+    "inkwell": false,
+    "ink": "Ruby",
+    "inks": [
+      "Ruby"
+    ],
+    "type": [
+      "Character"
+    ],
+    "classifications": [
+      "Storyborn",
+      "Hero"
+    ],
+    "text": "Rush (This character can challenge the turn they're played.)\nKID-TASTROPHE! Whenever this character challenges another character with 3 {S} or less, banish that character. (No damage is dealt in that challenge.)",
+    "keywords": [
+      "Rush"
+    ],
+    "move_cost": null,
+    "strength": 0,
+    "willpower": 1,
+    "lore": 1,
+    "rarity": "Promo",
+    "illustrators": [
+      "Malia Ewart"
+    ],
+    "collector_number": "6",
+    "lang": "en",
+    "flavor_text": null,
+    "tcgplayer_id": null,
+    "legalities": {
+      "core": "legal"
+    },
+    "set": {
+      "id": "set_b55bc6fc08484b40841f6956ba416fb2",
+      "code": "PD1",
+      "name": "PD1"
+    },
+    "prices": {},
+    "purchase_uris": {
+      "tcgplayer": null
+    }
+  },
+  {
+    "id": "crd_5478a1412fcc4736a0b67aa8b480f74c",
+    "name": "Merlin",
+    "version": "Envisioning the Future",
+    "layout": "normal",
+    "released_at": "2026-07-28",
+    "image_uris": {
+      "digital": {
+        "small": "https://cards.lorcast.io/card/digital/small/crd_5478a1412fcc4736a0b67aa8b480f74c.avif?1785783551",
+        "normal": "https://cards.lorcast.io/card/digital/normal/crd_5478a1412fcc4736a0b67aa8b480f74c.avif?1785783551",
+        "large": "https://cards.lorcast.io/card/digital/large/crd_5478a1412fcc4736a0b67aa8b480f74c.avif?1785783551"
+      }
+    },
+    "cost": 4,
+    "inkwell": false,
+    "ink": "Sapphire",
+    "inks": [
+      "Sapphire"
+    ],
+    "type": [
+      "Character"
+    ],
+    "classifications": [
+      "Dreamborn",
+      "Mentor",
+      "Sorcerer"
+    ],
+    "text": "MINOR TRICKERY When you play this character, you may draw a card from the bottom of your deck.\nAGE OF INCONVENIENCE When this character is banished, put this card from your discard on the bottom of your deck.",
+    "keywords": [],
+    "move_cost": null,
+    "strength": 1,
+    "willpower": 4,
+    "lore": 2,
+    "rarity": "Promo",
+    "illustrators": [
+      "Carmine Pucci"
+    ],
+    "collector_number": "7",
+    "lang": "en",
+    "flavor_text": null,
+    "tcgplayer_id": null,
+    "legalities": {
+      "core": "legal"
+    },
+    "set": {
+      "id": "set_b55bc6fc08484b40841f6956ba416fb2",
+      "code": "PD1",
+      "name": "PD1"
+    },
+    "prices": {},
+    "purchase_uris": {
+      "tcgplayer": null
+    }
+  },
+  {
+    "id": "crd_c9a6f2de21f3413886b50ab933c00c11",
+    "name": "Maximus",
+    "version": "Relentless Stallion",
+    "layout": "normal",
+    "released_at": "2026-07-28",
+    "image_uris": {
+      "digital": {
+        "small": "https://cards.lorcast.io/card/digital/small/crd_c9a6f2de21f3413886b50ab933c00c11.avif?1785783610",
+        "normal": "https://cards.lorcast.io/card/digital/normal/crd_c9a6f2de21f3413886b50ab933c00c11.avif?1785783610",
+        "large": "https://cards.lorcast.io/card/digital/large/crd_c9a6f2de21f3413886b50ab933c00c11.avif?1785783610"
+      }
+    },
+    "cost": 5,
+    "inkwell": false,
+    "ink": "Steel",
+    "inks": [
+      "Steel"
+    ],
+    "type": [
+      "Character"
+    ],
+    "classifications": [
+      "Storyborn",
+      "Ally"
+    ],
+    "text": "NO ESCAPE If you discarded a card this turn, this character gains Challenger +2 and can challenge ready characters this turn. (They get +2 {S} while challenging.)",
+    "keywords": [],
+    "move_cost": null,
+    "strength": 4,
+    "willpower": 5,
+    "lore": 1,
+    "rarity": "Promo",
+    "illustrators": [
+      "Therese Vildefall"
+    ],
+    "collector_number": "8",
+    "lang": "en",
+    "flavor_text": null,
+    "tcgplayer_id": null,
+    "legalities": {
+      "core": "legal"
+    },
+    "set": {
+      "id": "set_b55bc6fc08484b40841f6956ba416fb2",
+      "code": "PD1",
+      "name": "PD1"
+    },
+    "prices": {},
+    "purchase_uris": {
+      "tcgplayer": null
+    }
+  },
+  {
+    "id": "crd_c3e436c297ab479c948de1621608eed5",
+    "name": "Nick Wilde",
+    "version": "Inquisitive Harbormaster",
+    "layout": "normal",
+    "released_at": "2026-07-28",
+    "image_uris": {
+      "digital": {
+        "small": "https://cards.lorcast.io/card/digital/small/crd_c3e436c297ab479c948de1621608eed5.avif?1794058184",
+        "normal": "https://cards.lorcast.io/card/digital/normal/crd_c3e436c297ab479c948de1621608eed5.avif?1794058184",
+        "large": "https://cards.lorcast.io/card/digital/large/crd_c3e436c297ab479c948de1621608eed5.avif?1794058184"
+      }
+    },
+    "cost": 6,
+    "inkwell": true,
+    "ink": "Amber",
+    "inks": [
+      "Amber"
+    ],
+    "type": [
+      "Character"
+    ],
+    "classifications": [
+      "Dreamborn",
+      "Ally",
+      "Detective"
+    ],
+    "text": "Shift 4 {I} (You may pay 4 {I} to play this on top of one of your characters named Nick Wilde.)\nRESTRICTED ROUTE Whenever this character quests, you may give chosen character Adventurous until the start of your next turn. (They can't challenge and must quest if able.)",
+    "keywords": [
+      "Shift"
+    ],
+    "move_cost": null,
+    "strength": 3,
+    "willpower": 5,
+    "lore": 3,
+    "rarity": "Promo",
+    "illustrators": [
+      "Gianluca Barone"
+    ],
+    "collector_number": "9",
+    "lang": "en",
+    "flavor_text": null,
+    "tcgplayer_id": null,
+    "legalities": {
+      "core": "legal"
+    },
+    "set": {
+      "id": "set_b55bc6fc08484b40841f6956ba416fb2",
+      "code": "PD1",
+      "name": "PD1"
+    },
+    "prices": {},
+    "purchase_uris": {
+      "tcgplayer": null
+    }
+  },
+  {
+    "id": "crd_0f7e2dcb58f744d3b93ec717a52510e9",
+    "name": "Merlin",
+    "version": "Ink Drop Tinkerer",
+    "layout": "normal",
+    "released_at": "2026-07-28",
+    "image_uris": {
+      "digital": {
+        "small": "https://cards.lorcast.io/card/digital/small/crd_0f7e2dcb58f744d3b93ec717a52510e9.avif?1794058189",
+        "normal": "https://cards.lorcast.io/card/digital/normal/crd_0f7e2dcb58f744d3b93ec717a52510e9.avif?1794058189",
+        "large": "https://cards.lorcast.io/card/digital/large/crd_0f7e2dcb58f744d3b93ec717a52510e9.avif?1794058189"
+      }
+    },
+    "cost": 7,
+    "inkwell": false,
+    "ink": "Amethyst",
+    "inks": [
+      "Amethyst"
+    ],
+    "type": [
+      "Character"
+    ],
+    "classifications": [
+      "Dreamborn",
+      "Mentor",
+      "Sorcerer"
+    ],
+    "text": "Shift 5 {I} (You may pay 5 {I} to play this on top of one of your characters named Merlin.)\nWHAT A DISCOVERY! When you play this character, get 1 ink drop. If you used Shift to play him, get 2 ink drops instead. (Each ink drop may be removed to pay 1 {I}.)",
+    "keywords": [
+      "Shift"
+    ],
+    "move_cost": null,
+    "strength": 6,
+    "willpower": 8,
+    "lore": 3,
+    "rarity": "Promo",
+    "illustrators": [
+      "Kiersten Hale"
+    ],
+    "collector_number": "10",
+    "lang": "en",
+    "flavor_text": null,
+    "tcgplayer_id": null,
+    "legalities": {
+      "core": "legal"
+    },
+    "set": {
+      "id": "set_b55bc6fc08484b40841f6956ba416fb2",
+      "code": "PD1",
+      "name": "PD1"
+    },
+    "prices": {},
+    "purchase_uris": {
+      "tcgplayer": null
+    }
+  },
+  {
+    "id": "crd_0b812be183cc4398831c14531b57ca64",
+    "name": "Above the Crowd",
+    "layout": "normal",
+    "released_at": "2026-07-28",
+    "image_uris": {
+      "digital": {
+        "small": "https://cards.lorcast.io/card/digital/small/crd_0b812be183cc4398831c14531b57ca64.avif?1794058193",
+        "normal": "https://cards.lorcast.io/card/digital/normal/crd_0b812be183cc4398831c14531b57ca64.avif?1794058193",
+        "large": "https://cards.lorcast.io/card/digital/large/crd_0b812be183cc4398831c14531b57ca64.avif?1794058193"
+      }
+    },
+    "cost": 5,
+    "inkwell": true,
+    "ink": "Emerald",
+    "inks": [
+      "Emerald"
+    ],
+    "type": [
+      "Action",
+      "Song"
+    ],
+    "classifications": null,
+    "text": "(A character with cost 5 or more can {E} to sing this song for free.) \nPut chosen opposing character with 3 {S} or less on the bottom of their player's deck.",
+    "keywords": [],
+    "move_cost": null,
+    "strength": null,
+    "willpower": null,
+    "lore": null,
+    "rarity": "Promo",
+    "illustrators": [
+      "Raquel Villanueva"
+    ],
+    "collector_number": "11",
+    "lang": "en",
+    "flavor_text": null,
+    "tcgplayer_id": null,
+    "legalities": {
+      "core": "legal"
+    },
+    "set": {
+      "id": "set_b55bc6fc08484b40841f6956ba416fb2",
+      "code": "PD1",
+      "name": "PD1"
+    },
+    "prices": {},
+    "purchase_uris": {
+      "tcgplayer": null
+    }
+  },
+  {
+    "id": "crd_4c6b5315eeab4c76a65510be5fba6547",
+    "name": "Goofy",
+    "version": "Dancing Superstar",
+    "layout": "normal",
+    "released_at": "2026-07-28",
+    "image_uris": {
+      "digital": {
+        "small": "https://cards.lorcast.io/card/digital/small/crd_4c6b5315eeab4c76a65510be5fba6547.avif?1794058198",
+        "normal": "https://cards.lorcast.io/card/digital/normal/crd_4c6b5315eeab4c76a65510be5fba6547.avif?1794058198",
+        "large": "https://cards.lorcast.io/card/digital/large/crd_4c6b5315eeab4c76a65510be5fba6547.avif?1794058198"
+      }
+    },
+    "cost": 5,
+    "inkwell": true,
+    "ink": "Ruby",
+    "inks": [
+      "Ruby"
+    ],
+    "type": [
+      "Character"
+    ],
+    "classifications": [
+      "Dreamborn",
+      "Hero"
+    ],
+    "text": "Shift 3 {I} (You may pay 3 {I} to play this on top of one of your characters named Goofy.)\nSinger 6 (This character counts as cost 6 to sing songs.)\nIN THE GROOVE Whenever this character quests, your other characters with Singer get +1 {L} this turn.",
+    "keywords": [
+      "Shift",
+      "Singer"
+    ],
+    "move_cost": null,
+    "strength": 5,
+    "willpower": 4,
+    "lore": 2,
+    "rarity": "Promo",
+    "illustrators": [
+      "Koni"
+    ],
+    "collector_number": "12",
+    "lang": "en",
+    "flavor_text": null,
+    "tcgplayer_id": null,
+    "legalities": {
+      "core": "legal"
+    },
+    "set": {
+      "id": "set_b55bc6fc08484b40841f6956ba416fb2",
+      "code": "PD1",
+      "name": "PD1"
+    },
+    "prices": {},
+    "purchase_uris": {
+      "tcgplayer": null
+    }
+  },
+  {
+    "id": "crd_fa926ff89b2f43fea23c4ec0e0ccee35",
+    "name": "Judy Hopps",
+    "version": "Day Camp Instructor",
+    "layout": "normal",
+    "released_at": "2026-07-28",
+    "image_uris": {
+      "digital": {
+        "small": "https://cards.lorcast.io/card/digital/small/crd_fa926ff89b2f43fea23c4ec0e0ccee35.avif?1794058203",
+        "normal": "https://cards.lorcast.io/card/digital/normal/crd_fa926ff89b2f43fea23c4ec0e0ccee35.avif?1794058203",
+        "large": "https://cards.lorcast.io/card/digital/large/crd_fa926ff89b2f43fea23c4ec0e0ccee35.avif?1794058203"
+      }
+    },
+    "cost": 2,
+    "inkwell": false,
+    "ink": "Sapphire",
+    "inks": [
+      "Sapphire"
+    ],
+    "type": [
+      "Character"
+    ],
+    "classifications": [
+      "Storyborn",
+      "Hero",
+      "Detective"
+    ],
+    "text": "Support (Whenever this character quests, you may add their {S} to another chosen character's {S} this turn.)\nLEND A PAW When you play this character, if you played another character this turn, you may put the top card of your deck into your inkwell facedown and exerted.",
+    "keywords": [
+      "Support"
+    ],
+    "move_cost": null,
+    "strength": 2,
+    "willpower": 2,
+    "lore": 1,
+    "rarity": "Promo",
+    "illustrators": [
+      "Jared Mathews / Amber Kommavongsa"
+    ],
+    "collector_number": "13",
+    "lang": "en",
+    "flavor_text": null,
+    "tcgplayer_id": null,
+    "legalities": {
+      "core": "legal"
+    },
+    "set": {
+      "id": "set_b55bc6fc08484b40841f6956ba416fb2",
+      "code": "PD1",
+      "name": "PD1"
+    },
+    "prices": {},
+    "purchase_uris": {
+      "tcgplayer": null
+    }
+  },
+  {
+    "id": "crd_5694cee280f74d949494a3d2e105d51b",
+    "name": "Berlioz",
+    "version": "Tiny Rascal",
+    "layout": "normal",
+    "released_at": "2026-07-28",
+    "image_uris": {
+      "digital": {
+        "small": "https://cards.lorcast.io/card/digital/small/crd_5694cee280f74d949494a3d2e105d51b.avif?1794058207",
+        "normal": "https://cards.lorcast.io/card/digital/normal/crd_5694cee280f74d949494a3d2e105d51b.avif?1794058207",
+        "large": "https://cards.lorcast.io/card/digital/large/crd_5694cee280f74d949494a3d2e105d51b.avif?1794058207"
+      }
+    },
+    "cost": 1,
+    "inkwell": true,
+    "ink": "Steel",
+    "inks": [
+      "Steel"
+    ],
+    "type": [
+      "Character"
+    ],
+    "classifications": [
+      "Storyborn",
+      "Ally"
+    ],
+    "text": "SHARP LITTLE CLAWS When you play this character, you may deal 1 damage to chosen character.",
+    "keywords": [],
+    "move_cost": null,
+    "strength": 0,
+    "willpower": 1,
+    "lore": 1,
+    "rarity": "Promo",
+    "illustrators": [
+      "Brian Weisz"
+    ],
+    "collector_number": "14",
+    "lang": "en",
+    "flavor_text": "\"This'll show that mean ol' butler.\"",
+    "tcgplayer_id": null,
+    "legalities": {
+      "core": "legal"
+    },
+    "set": {
+      "id": "set_b55bc6fc08484b40841f6956ba416fb2",
+      "code": "PD1",
+      "name": "PD1"
+    },
+    "prices": {},
+    "purchase_uris": {
+      "tcgplayer": null
+    }
+  },
+  {
+    "id": "crd_e1842252c072473883eff624b3844083",
+    "name": "The Beanstalk",
+    "version": "Onward and Upward",
+    "layout": "landscape",
+    "released_at": "2026-07-28",
+    "image_uris": {
+      "digital": {
+        "small": "https://cards.lorcast.io/card/digital/small/crd_e1842252c072473883eff624b3844083.avif?1794058211",
+        "normal": "https://cards.lorcast.io/card/digital/normal/crd_e1842252c072473883eff624b3844083.avif?1794058211",
+        "large": "https://cards.lorcast.io/card/digital/large/crd_e1842252c072473883eff624b3844083.avif?1794058211"
+      }
+    },
+    "cost": 1,
+    "inkwell": true,
+    "ink": "Emerald",
+    "inks": [
+      "Emerald"
+    ],
+    "type": [
+      "Location"
+    ],
+    "classifications": null,
+    "text": "THE DISTANT REACHES Characters get +1 {S} and gain Evasive while here. (Only characters with Evasive can challenge them.)",
+    "keywords": [],
+    "move_cost": 1,
+    "strength": null,
+    "willpower": 6,
+    "lore": 0,
+    "rarity": "Promo",
+    "illustrators": [
+      "Alyssa Lee"
+    ],
+    "collector_number": "17",
+    "lang": "en",
+    "flavor_text": null,
+    "tcgplayer_id": null,
+    "legalities": {
+      "core": "legal"
+    },
+    "set": {
+      "id": "set_b55bc6fc08484b40841f6956ba416fb2",
+      "code": "PD1",
+      "name": "PD1"
+    },
+    "prices": {},
+    "purchase_uris": {
+      "tcgplayer": null
+    }
+  }
+]

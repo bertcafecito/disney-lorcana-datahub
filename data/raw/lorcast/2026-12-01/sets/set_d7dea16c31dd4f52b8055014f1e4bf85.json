@@ -1,0 +1,377 @@
+[
+  {
+    "id": "crd_3f95a27f69b14b4790eefa11f334a235",
+    "name": "Everyone Knows Juanita",
+    "layout": "normal",
+    "released_at": "2026-10-16",
+    "image_uris": {
+      "digital": {
+        "small": "https://cards.lorcast.io/card/digital/small/crd_3f95a27f69b14b4790eefa11f334a235.avif?1794058215",
+        "normal": "https://cards.lorcast.io/card/digital/normal/crd_3f95a27f69b14b4790eefa11f334a235.avif?1794058215",
+        "large": "https://cards.lorcast.io/card/digital/large/crd_3f95a27f69b14b4790eefa11f334a235.avif?1794058215"
+      }
+    },
+    "cost": 5,
+    "inkwell": false,
+    "ink": "Amethyst",
+    "inks": [
+      "Amethyst"
+    ],
+    "type": [
+      "Action",
+      "Song"
+    ],
+    "classifications": null,
+    "text": "(A character with cost 5 or more can {E} to sing this song for free.)\nDraw 2 cards. If you have 10 or more cards in your discard, draw 3 cards instead.",
+    "keywords": [],
+    "move_cost": null,
+    "strength": null,
+    "willpower": null,
+    "lore": null,
+    "rarity": "Promo",
+    "illustrators": [
+      "Julian del Rey"
+    ],
+    "collector_number": "1",
+    "lang": "en",
+    "flavor_text": null,
+    "tcgplayer_id": null,
+    "legalities": {
+      "core": "legal"
+    },
+    "set": {
+      "id": "set_d7dea16c31dd4f52b8055014f1e4bf85",
+      "code": "RPH",
+      "name": "RPH"
+    },
+    "prices": {},
+    "purchase_uris": {
+      "tcgplayer": null
+    }
+  },
+  {
+    "id": "crd_ce6017088882459c9367c13523807bac",
+    "name": "Tramp",
+    "version": "Quick on His Feet",
+    "layout": "normal",
+    "released_at": "2026-10-16",
+    "image_uris": {
+      "digital": {
+        "small": "https://cards.lorcast.io/card/digital/small/crd_ce6017088882459c9367c13523807bac.avif?1794058219",
+        "normal": "https://cards.lorcast.io/card/digital/normal/crd_ce6017088882459c9367c13523807bac.avif?1794058219",
+        "large": "https://cards.lorcast.io/card/digital/large/crd_ce6017088882459c9367c13523807bac.avif?1794058219"
+      }
+    },
+    "cost": 2,
+    "inkwell": true,
+    "ink": "Ruby",
+    "inks": [
+      "Ruby"
+    ],
+    "type": [
+      "Character"
+    ],
+    "classifications": [
+      "Storyborn",
+      "Hero"
+    ],
+    "text": "GIVE CHASE When you play this character, choose one:\n• Exert chosen character with 1 {S} or less.\n• This character gains Rush this turn. (They can challenge the turn they're played.)",
+    "keywords": [],
+    "move_cost": null,
+    "strength": 2,
+    "willpower": 2,
+    "lore": 1,
+    "rarity": "Promo",
+    "illustrators": [
+      "Dani Fdez / Greg Shrader"
+    ],
+    "collector_number": "2",
+    "lang": "en",
+    "flavor_text": null,
+    "tcgplayer_id": null,
+    "legalities": {
+      "core": "legal"
+    },
+    "set": {
+      "id": "set_d7dea16c31dd4f52b8055014f1e4bf85",
+      "code": "RPH",
+      "name": "RPH"
+    },
+    "prices": {},
+    "purchase_uris": {
+      "tcgplayer": null
+    }
+  },
+  {
+    "id": "crd_d7dfca6cdf104d02b127fc513fd879ed",
+    "name": "Arthur",
+    "version": "Novice Blacksmith",
+    "layout": "normal",
+    "released_at": "2026-10-16",
+    "image_uris": {
+      "digital": {
+        "small": "https://cards.lorcast.io/card/digital/small/crd_d7dfca6cdf104d02b127fc513fd879ed.avif?1794058224",
+        "normal": "https://cards.lorcast.io/card/digital/normal/crd_d7dfca6cdf104d02b127fc513fd879ed.avif?1794058224",
+        "large": "https://cards.lorcast.io/card/digital/large/crd_d7dfca6cdf104d02b127fc513fd879ed.avif?1794058224"
+      }
+    },
+    "cost": 2,
+    "inkwell": true,
+    "ink": "Steel",
+    "inks": [
+      "Steel"
+    ],
+    "type": [
+      "Character"
+    ],
+    "classifications": [
+      "Dreamborn",
+      "Hero"
+    ],
+    "text": "CAREFUL CRAFTING When you play this character, you may pay 1 {I} to get 1 ink drop. (You may remove an ink drop to pay 1 {I}.)",
+    "keywords": [],
+    "move_cost": null,
+    "strength": 2,
+    "willpower": 3,
+    "lore": 1,
+    "rarity": "Promo",
+    "illustrators": [
+      "Leonardo Giammichele"
+    ],
+    "collector_number": "3",
+    "lang": "en",
+    "flavor_text": "\"You need a strong arm and a strong mind to craft these ink drops.\"\n—Merlin",
+    "tcgplayer_id": null,
+    "legalities": {
+      "core": "legal"
+    },
+    "set": {
+      "id": "set_d7dea16c31dd4f52b8055014f1e4bf85",
+      "code": "RPH",
+      "name": "RPH"
+    },
+    "prices": {},
+    "purchase_uris": {
+      "tcgplayer": null
+    }
+  },
+  {
+    "id": "crd_95fab0327bd34487ba15e94a79048711",
+    "name": "Minnie Mouse",
+    "version": "Urban Visionary",
+    "layout": "normal",
+    "released_at": "2026-10-16",
+    "image_uris": {
+      "digital": {
+        "small": "https://cards.lorcast.io/card/digital/small/crd_95fab0327bd34487ba15e94a79048711.avif?1794058229",
+        "normal": "https://cards.lorcast.io/card/digital/normal/crd_95fab0327bd34487ba15e94a79048711.avif?1794058229",
+        "large": "https://cards.lorcast.io/card/digital/large/crd_95fab0327bd34487ba15e94a79048711.avif?1794058229"
+      }
+    },
+    "cost": 8,
+    "inkwell": true,
+    "ink": "Sapphire",
+    "inks": [
+      "Sapphire"
+    ],
+    "type": [
+      "Character"
+    ],
+    "classifications": [
+      "Dreamborn",
+      "Hero"
+    ],
+    "text": "Ward (Opponents can't choose this character except to challenge.)\nALL BY DESIGN At the end of your turn, if this character is exerted, you may look at the cards in your inkwell and then you may return one to your hand. If you do either, exert all cards in your inkwell.",
+    "keywords": [
+      "Ward"
+    ],
+    "move_cost": null,
+    "strength": 6,
+    "willpower": 6,
+    "lore": 3,
+    "rarity": "Promo",
+    "illustrators": [
+      "Federico Maria Cugliari"
+    ],
+    "collector_number": "4",
+    "lang": "en",
+    "flavor_text": null,
+    "tcgplayer_id": null,
+    "legalities": {
+      "core": "legal"
+    },
+    "set": {
+      "id": "set_d7dea16c31dd4f52b8055014f1e4bf85",
+      "code": "RPH",
+      "name": "RPH"
+    },
+    "prices": {},
+    "purchase_uris": {
+      "tcgplayer": null
+    }
+  },
+  {
+    "id": "crd_2b208ddf3d1a436e9a154e7c24f92689",
+    "name": "Nick Wilde",
+    "version": "Providing Backup",
+    "layout": "normal",
+    "released_at": "2026-10-16",
+    "image_uris": {
+      "digital": {
+        "small": "https://cards.lorcast.io/card/digital/small/crd_2b208ddf3d1a436e9a154e7c24f92689.avif?1794058234",
+        "normal": "https://cards.lorcast.io/card/digital/normal/crd_2b208ddf3d1a436e9a154e7c24f92689.avif?1794058234",
+        "large": "https://cards.lorcast.io/card/digital/large/crd_2b208ddf3d1a436e9a154e7c24f92689.avif?1794058234"
+      }
+    },
+    "cost": 2,
+    "inkwell": true,
+    "ink": "Amber",
+    "inks": [
+      "Amber"
+    ],
+    "type": [
+      "Character"
+    ],
+    "classifications": [
+      "Storyborn",
+      "Ally",
+      "Detective"
+    ],
+    "text": "I'VE GOT THIS While you have another Detective character in play, this character gains Support. (Whenever they quest, you may add their {S} to another chosen character's {S} this turn.)",
+    "keywords": [],
+    "move_cost": null,
+    "strength": 3,
+    "willpower": 2,
+    "lore": 1,
+    "rarity": "Promo",
+    "illustrators": [
+      "Otto Paredes"
+    ],
+    "collector_number": "5",
+    "lang": "en",
+    "flavor_text": null,
+    "tcgplayer_id": null,
+    "legalities": {
+      "core": "legal"
+    },
+    "set": {
+      "id": "set_d7dea16c31dd4f52b8055014f1e4bf85",
+      "code": "RPH",
+      "name": "RPH"
+    },
+    "prices": {},
+    "purchase_uris": {
+      "tcgplayer": null
+    }
+  },
+  {
+    "id": "crd_aadb4c7f802e415c8c62a36751c2ef21",
+    "name": "Honey Lemon",
+    "version": "Testing the Limits",
+    "layout": "normal",
+    "released_at": "2026-10-16",
+    "image_uris": {
+      "digital": {
+        "small": "https://cards.lorcast.io/card/digital/small/crd_aadb4c7f802e415c8c62a36751c2ef21.avif?1794058239",
+        "normal": "https://cards.lorcast.io/card/digital/normal/crd_aadb4c7f802e415c8c62a36751c2ef21.avif?1794058239",
+        "large": "https://cards.lorcast.io/card/digital/large/crd_aadb4c7f802e415c8c62a36751c2ef21.avif?1794058239"
+      }
+    },
+    "cost": 3,
+    "inkwell": true,
+    "ink": "Emerald",
+    "inks": [
+      "Emerald"
+    ],
+    "type": [
+      "Character"
+    ],
+    "classifications": [
+      "Storyborn",
+      "Super",
+      "Hero",
+      "Inventor"
+    ],
+    "text": "ADVANCED CHEMISTRY When you play this character and whenever she quests, you may banish chosen item of yours. If you do, draw a card and get 1 ink drop. (You may remove an ink drop to pay 1 {I}.)",
+    "keywords": [],
+    "move_cost": null,
+    "strength": 2,
+    "willpower": 2,
+    "lore": 1,
+    "rarity": "Promo",
+    "illustrators": [
+      "Maxine Vee"
+    ],
+    "collector_number": "6",
+    "lang": "en",
+    "flavor_text": null,
+    "tcgplayer_id": null,
+    "legalities": {
+      "core": "legal"
+    },
+    "set": {
+      "id": "set_d7dea16c31dd4f52b8055014f1e4bf85",
+      "code": "RPH",
+      "name": "RPH"
+    },
+    "prices": {},
+    "purchase_uris": {
+      "tcgplayer": null
+    }
+  },
+  {
+    "id": "crd_01226f5fe49b4b4b8edab05256882fb3",
+    "name": "Honey Lemon",
+    "version": "Testing the Limits",
+    "layout": "normal",
+    "released_at": "2026-10-16",
+    "image_uris": {
+      "digital": {
+        "small": "https://cards.lorcast.io/card/digital/small/crd_01226f5fe49b4b4b8edab05256882fb3.avif?1794058243",
+        "normal": "https://cards.lorcast.io/card/digital/normal/crd_01226f5fe49b4b4b8edab05256882fb3.avif?1794058243",
+        "large": "https://cards.lorcast.io/card/digital/large/crd_01226f5fe49b4b4b8edab05256882fb3.avif?1794058243"
+      }
+    },
+    "cost": 3,
+    "inkwell": true,
+    "ink": "Emerald",
+    "inks": [
+      "Emerald"
+    ],
+    "type": [
+      "Character"
+    ],
+    "classifications": [
+      "Storyborn",
+      "Super",
+      "Hero",
+      "Inventor"
+    ],
+    "text": "ADVANCED CHEMISTRY When you play this character and whenever she quests, you may banish chosen item of yours. If you do, draw a card and get 1 ink drop. (You may remove an ink drop to pay 1 {I}.)",
+    "keywords": [],
+    "move_cost": null,
+    "strength": 2,
+    "willpower": 2,
+    "lore": 1,
+    "rarity": "Promo",
+    "illustrators": [
+      "Maxine Vee"
+    ],
+    "collector_number": "7",
+    "lang": "en",
+    "flavor_text": null,
+    "tcgplayer_id": null,
+    "legalities": {
+      "core": "legal"
+    },
+    "set": {
+      "id": "set_d7dea16c31dd4f52b8055014f1e4bf85",
+      "code": "RPH",
+      "name": "RPH"
+    },
+    "prices": {},
+    "purchase_uris": {
+      "tcgplayer": null
+    }
+  }
+]
